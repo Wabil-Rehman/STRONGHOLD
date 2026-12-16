@@ -1,0 +1,6 @@
+# raylib is a third-party library, so GitHub leaves it out of the language statistics
+lib/** linguist-vendored
+
+*.dll binary
+*.lib binary
+*.ttf binary
