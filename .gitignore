@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+/x64/
+/Debug/
+/Release/
+/OOP Fin*/
+
+# The game writes this file when you save
+save_game.txt
